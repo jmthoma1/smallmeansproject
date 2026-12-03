@@ -4,23 +4,129 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>About | Small Means Project</title>
+  <meta name="description" content="The personal story behind Small Means Project: original music inspired by sacred study, musical curiosity, and faith in Jesus Christ.">
   <link rel="icon" type="image/x-icon" href="/favicon.ico?v=1">
   <style>
     
 :root{--ink:#24333a;--muted:#64757b;--gold:#b58a42;--cream:#faf8f2;--line:#e7e4db}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}a{color:inherit}header{background:#fff;border-bottom:1px solid var(--line)}.wrap{max-width:1170px;margin:auto;padding:0 25px}.nav{min-height:76px;display:flex;justify-content:space-between;align-items:center;gap:20px}.brand{font-weight:800;letter-spacing:.11em;text-decoration:none;font-size:1rem}.navlinks{display:flex;gap:24px;align-items:center}.navlinks a{text-decoration:none;font-size:.93rem;font-weight:600}.navlinks a:hover,.card a:hover{text-decoration:underline}.navlinks a:hover{text-decoration:underline}body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;background:radial-gradient(circle at 84% 20%,#f7e8c9,transparent 43%),linear-gradient(130deg,#f6f0df,#fefdf9 65%)}main{flex:1;display:flex;align-items:center;width:100%}a:focus-visible,button:focus-visible{outline:3px solid #9a742f;outline-offset:4px}footer{text-align:center;color:#52636b;font-size:.78rem;padding:10px 18px}@media(max-width:550px){.wrap{padding:0 18px}.nav{min-height:68px;gap:12px}.brand{font-size:.81rem}.navlinks{gap:10px}.navlinks a{font-size:.8rem}}
-    main{display:block;padding:clamp(36px,8vw,96px) 0}
-    .about{max-width:810px}
-    h1{font:700 clamp(2.2rem,6vw,4.15rem)/1.05 Georgia,serif;letter-spacing:-.045em;margin:0 0 20px}
-    .back{color:#52636b;text-underline-offset:3px}
+
+    main{display:block;padding:clamp(30px,6vw,72px) 0}
+    .about{max-width:860px}
+    .intro{text-align:center;margin-bottom:48px}
+    .eyebrow{text-transform:uppercase;letter-spacing:.2em;font-size:.76rem;font-weight:800;color:#8a652a}
+    h1{font:700 clamp(2.4rem,6vw,4.15rem)/1.05 Georgia,serif;letter-spacing:-.045em;margin:16px 0}
+    .intro:after{content:"";display:block;width:64px;height:3px;background:var(--gold);margin:30px auto 0}
+    .story{max-width:720px;margin:auto}
+    .story section{margin:0 0 44px}
+    .story h2{font:700 clamp(1.55rem,3.5vw,2.15rem)/1.2 Georgia,serif;letter-spacing:-.025em;margin:0 0 18px}
+    .story p{font-size:1.06rem;line-height:1.85;margin:0 0 16px}
+    .opening p:first-of-type{font-size:1.18rem;line-height:1.75}
+    .pullquote{margin:28px 0;padding:20px 25px;border-left:3px solid var(--gold);background:#fff9ed;font:italic 1.4rem/1.5 Georgia,serif}
+    .collections{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:22px 0}
+    .collection{display:block;text-decoration:none;background:#fffdf8;border:1px solid var(--line);border-radius:8px;overflow:hidden;transition:box-shadow .2s,transform .2s}
+    .collection:hover{box-shadow:0 8px 20px #24333a20;transform:translateY(-3px)}
+    .collection img{width:100%;height:auto;aspect-ratio:1;display:block}
+    .collection div{padding:15px}
+    .collection h3{font:700 1.2rem Georgia,serif;margin:0 0 8px}
+    .collection p{font-size:.9rem;line-height:1.55;margin:0;color:#52636b}
+    .scripture{background:#f6ecda;border:1px solid #e7d6b7;text-align:center;padding:clamp(20px,5vw,36px);border-radius:8px;margin:24px 0}
+    .scripture blockquote{font:italic clamp(1.25rem,3vw,1.65rem)/1.5 Georgia,serif;margin:0 0 14px}
+    .scripture a{font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;text-underline-offset:3px}
+    .closing{font:italic 1.38rem/1.55 Georgia,serif!important;color:#78551d}
+    .disclaimer{border-top:1px solid var(--line);padding-top:22px;color:#52636b;font-size:.84rem!important;line-height:1.65!important}
+    .back{display:inline-block;margin-top:12px;color:#52636b;text-underline-offset:3px;font-weight:600}
+    @media(max-width:600px){.intro{margin-bottom:32px}.story section{margin-bottom:34px}.story p{font-size:1rem;line-height:1.75}.collections{grid-template-columns:1fr;gap:12px}.collection{display:flex;align-items:center}.collection img{width:108px;flex:none}.collection div{padding:12px}.collection h3{font-size:1.08rem}.pullquote{font-size:1.25rem}}
+    @media(prefers-reduced-motion:reduce){.collection{transition:none}.collection:hover{transform:none}}
   </style>
 </head>
 <body>
   <header><div class="wrap nav"><a class="brand" href="/">SMALL MEANS PROJECT</a></div></header>
   <main>
     <div class="wrap about">
-      <h1>About Small Means Project</h1>
-      <!-- Add About copy here. -->
-      <a class="back" href="/">Back to Music Collections</a>
+
+      <div class="intro">
+        <div class="eyebrow">Original Music • Inspired by Sacred Study</div>
+        <h1>About Small Means Project</h1>
+      </div>
+      <article class="story">
+        <section class="opening">
+          <h2>An Unexpected Beginning</h2>
+          <p>I've never considered myself a musician or a songwriter. My musical abilities extend to little more than plinking away at a piano. But I've always loved music, and as a member of The Church of Jesus Christ of Latter-day Saints, I've always loved the gospel of Jesus Christ.</p>
+          <p>Small Means Project grew out of an unexpected intersection of those two interests, a curiosity about artificial intelligence, and a birthday present for my wife.</p>
+          <p>I first learned about Suno, an AI music generation platform, through a daily technology newsletter called <em>The Rundown AI</em>. Suno was still in its infancy, and while the technology was fascinating, my early experiments produced music that was unmistakably computer-generated.</p>
+          <p>After watching several YouTube videos of people surprising their wives with personalized songs, I decided to create one for my wife's birthday in November 2025. I was surprised not only by her reaction but also by how far the technology had progressed. The music sounded remarkably good, and the possibilities suddenly seemed much greater than I had imagined.</p>
+          <p>In March 2026, while trying to demonstrate those possibilities to my family, I created a song based on 1 Nephi 3:7 titled <em>Go and Do</em>.</p>
+          <p>One song led to another, and what began as an experiment eventually became Small Means Project.</p>
+        </section>
+        <section>
+          <h2>Who Says Sacred Music Has to Sound a Certain Way?</h2>
+          <p>My musical tastes have never fit neatly into a single category. I've also been a longtime listener of contemporary Christian music (CCM) and particularly enjoyed the documentary <em>The Jesus Music</em>, which explores the development of that musical movement.</p>
+          <p>TobyMac is my favorite contemporary Christian artist, largely because of his willingness to explore different genres, blend musical styles, and express his faith through music that is creative, energetic, and genuinely enjoyable to listen to.</p>
+          <p>Another unexpected source of inspiration came while watching <em>The Chosen</em>. During the scene involving Jesus and the woman at the well, I was struck by the musical choices. The music had a little swag!</p>
+          <p>It reinforced something I had been coming to appreciate: Christian music doesn't have to fit into a narrowly defined musical box.</p>
+          <p>While I value the musical traditions of my faith, I've often wished there were more contemporary music reflecting Latter-day Saint beliefs and scriptural teachings—music that I would naturally include in my everyday playlists.</p>
+          <p>My earliest scripture-inspired songs leaned heavily toward conventional contemporary Christian music. As the project progressed, however, I began exploring a much broader musical landscape.</p>
+          <p>After all, a song doesn't have to sound like something we would sing in sacrament meeting to carry a meaningful spiritual message.</p>
+        </section>
+        <section>
+          <h2>A Different Way to Study the Scriptures</h2>
+          <p>For years, my personal Book of Mormon study has followed a simple pattern: I read it from beginning to end, and when I finish, I start again.</p>
+          <p>Having read the book many times, I found that certain chapters naturally received more of my attention than others. Creating music gave me a reason to approach another reading with fresh eyes.</p>
+          <p>Take 1 Nephi 6, for example. It contains only six verses and is a chapter I might ordinarily have read rather quickly. This time, however, I found myself asking different questions.</p>
+          <p>Why did Nephi include this chapter? What was he trying to communicate? What could I take away from it? How might that message be expressed through music?</p>
+          <p>I began approaching every chapter with that same curiosity.</p>
+          <p>The Isaiah chapters in 2 Nephi, which many of us have been tempted to hurry through, have become some of my favorite chapters since putting their messages to music.</p>
+          <p>Creating these songs has encouraged me to consider individual verses more carefully, explore different perspectives, recognize connections to modern life, and discover meaning in passages I had previously overlooked.</p>
+          <p>Perhaps most importantly, the music anchors the scriptures in my mind. When someone discusses a particular scriptural story or principle, I often find that a melody or lyric immediately comes to mind.</p>
+          <p>Scripture study has become something I look forward to in a whole new way.</p>
+        </section>
+        <section>
+          <h2>Sacred Messages, Unexpected Sounds</h2>
+          <p>One of my favorite aspects of the project is discovering how well unexpected musical genres can complement sacred messages.</p>
+          <p>Who says Isaiah can't inspire a cowboy song? Handel's <em>Messiah</em> may be considerably more famous, but I've become rather fond of my own Western interpretation of Isaiah's messianic prophecy.</p>
+          <p>Sometimes the musical style simply fits. <em>It Wasn't the Axe</em> became an Irish pub-style song. <em>I'm Better than You</em>, inspired by the Zoramites and their worship on the Rameumptom, uses humor to highlight the absurdity of their pride.</p>
+          <p>Other songs explore progressive rock, country, rap, gospel, jazz, reggae, bluegrass, Celtic music, and numerous other styles.</p>
+          <p>Sometimes a song is serious and reflective. Sometimes it's energetic, humorous, or playful. Sometimes the lyrics tell a scriptural story, while other times they explore an ancient principle through a modern experience.</p>
+          <aside class="pullquote">Reverence and solemnity are not necessarily the same thing.</aside>
+          <p>I don't believe that a particular musical genre has a monopoly on spiritual expression. The challenge—and much of the fun—is finding a musical style and lyrical approach that fit the message.</p>
+        </section>
+        <section>
+          <h2>From Sacred Study to Song</h2>
+          <p>The music on Small Means Project is created with the assistance of artificial intelligence, and I make no secret of that.</p>
+          <p>I don't sing, play the instruments, or produce music in the traditional sense. AI tools have made it possible for someone like me, without formal musical training, to explore creative ideas that would otherwise have been beyond my abilities.</p>
+          <p>Each song begins with sacred study. I identify a story, principle, perspective, or personal takeaway that I want to explore. From there, I work with AI tools to develop lyrics, experiment with musical styles, refine the message, and generate different versions of the song.</p>
+          <p>Sometimes everything comes together surprisingly quickly. Other times, I spend considerable time rewriting lyrics, adjusting the musical direction, or experimenting with entirely different approaches. Occasionally, I abandon an idea altogether and start over.</p>
+          <p>Ultimately, the lyrics and the music have to fit, and the finished song has to be something I genuinely enjoy listening to.</p>
+          <p>The technology continues to improve, and I continue to learn how to use it more effectively. It is a fascinating creative tool, but the technology itself is not the purpose of the project.</p>
+          <p>The music is.</p>
+        </section>
+        <section>
+          <h2>Three Collections. One Purpose.</h2>
+          <p>What began with the Book of Mormon has expanded to include other areas of my personal gospel study.</p>
+          <nav class="collections" aria-label="Explore the music collections">
+            <a class="collection" href="/collections/gold-records/"><img src="/collections/gold-records/cover.jpg" width="1400" height="1400" loading="lazy" alt=""><div><h3>Gold Records</h3><p>A musical journey through the Book of Mormon, exploring its stories, characters, doctrines, and testimonies of Jesus Christ, one chapter at a time.</p></div></a>
+            <a class="collection" href="/collections/voices-of-truth/"><img src="/collections/voices-of-truth/cover.jpg" width="1400" height="1400" loading="lazy" alt=""><div><h3>Voices of Truth</h3><p>Original songs inspired by messages delivered during General Conference of The Church of Jesus Christ of Latter-day Saints, including explorations of past conferences through different musical styles.</p></div></a>
+            <a class="collection" href="/collections/line-upon-line/"><img src="/collections/line-upon-line/cover.jpg" width="1400" height="1400" loading="lazy" alt=""><div><h3>Line upon Line</h3><p>Music inspired by the weekly Come, Follow Me curriculum, exploring sacred writings and their application to everyday life.</p></div></a>
+          </nav>
+          <p>I look forward to expanding these collections, exploring other books of scripture, and continuing to discover new ways to bring sacred study and music together.</p>
+        </section>
+        <section>
+          <h2>By Small and Simple Things</h2>
+          <p>The name Small Means Project comes from Alma 37:6–7:</p>
+          <div class="scripture"><blockquote>“By small and simple things are great things brought to pass; and small means in many instances doth confound the wise.”</blockquote><a href="https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/37?lang=eng&amp;id=p6-p7#p6">Alma 37:6–7</a></div>
+          <p>This project is, first and foremost, a personal passion project. It is not a business venture, an attempt to establish myself as a recording artist, or a formal ministry.</p>
+          <p>I simply wanted to create music that I wished existed.</p>
+          <p>Even if no one else ever listened to these songs, the project would still have been worthwhile. It has enriched my scripture study, given me a creative outlet, strengthened my faith, and provided me with a growing collection of music that I genuinely enjoy.</p>
+          <p>But having created the music, why not share it?</p>
+          <p>I've made these collections available so that anyone who is interested can explore them, enjoy them, and perhaps discover something meaningful along the way.</p>
+          <p>The songs represent my personal takeaways from sacred study. Others may read the same scriptures or listen to the same General Conference messages and come away with entirely different insights. That's one of the wonderful things about personal gospel study.</p>
+          <p>I hope these songs encourage listeners to return to the original sources, discover their own insights, and perhaps reconsider what uplifting music can sound like.</p>
+          <p>And if, along the way, a song brings comfort, offers encouragement, makes someone smile, or helps someone remember a meaningful gospel principle, then sharing it has been worthwhile.</p>
+          <p class="closing">Above all, I hope that Small Means Project can be one small means of drawing us closer to our Savior, Jesus Christ.</p>
+        </section>
+        <p class="disclaimer"><em>Small Means Project is an independent, personal creative endeavor and is not affiliated with, sponsored by, or endorsed by The Church of Jesus Christ of Latter-day Saints. The songs are AI-assisted creative interpretations of sacred writings and gospel messages and are not intended to represent official Church teachings or replace personal scripture study.</em></p>
+        <a class="back" href="/">Back to Music Collections</a>
+      </article>
     </div>
   </main>
   <footer>A Small Means Productions Project · © <span id="year">2026</span> Small Means Project</footer>
